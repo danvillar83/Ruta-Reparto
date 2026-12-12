@@ -5,3 +5,5 @@ Menú: importar Excel, localizar, validar direcciones, gestionar grupos, optimiz
 2.6.3: Encierra puntos sucesivamente sin nombres. Deshacer selección elimina la última. Optimizar pregunta cómo tratar las paradas libres. La integración usa una heurística de tiempos OSRM, no garantiza óptimo global.
 
 Rotación: en Configuración elige Manual, Automática o Norte fijo. En Manual gira con dos dedos; la brújula vuelve al norte y pasa de automática a manual. Durante selección libre se desactiva el giro. Requiere cargar leaflet-rotate desde CDN; si falla, el mapa normal permanece disponible. GPS automático requiere rumbo y velocidad fiables. Pendiente prueba real Android.
+
+2.7: selección de un solo gesto, mapa libre al soltar, etiquetas a zoom 16, historial local y paleta turquesa. No borrar datos del navegador.
