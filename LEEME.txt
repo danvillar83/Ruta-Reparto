@@ -7,3 +7,4 @@ Menú: importar Excel, localizar, validar direcciones, gestionar grupos, optimiz
 Rotación: en Configuración elige Manual, Automática o Norte fijo. En Manual gira con dos dedos; la brújula vuelve al norte y pasa de automática a manual. Durante selección libre se desactiva el giro. Requiere cargar leaflet-rotate desde CDN; si falla, el mapa normal permanece disponible. GPS automático requiere rumbo y velocidad fiables. Pendiente prueba real Android.
 
 2.7: selección de un solo gesto, mapa libre al soltar, etiquetas a zoom 16, historial local y paleta turquesa. No borrar datos del navegador.
+2.8: marcadores persistentes, reapertura, historial de intentos, ubicación en vehículo, avance, edición de selecciones e inversión de pendientes.
