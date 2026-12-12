@@ -6,3 +6,5 @@ OSRM público sin clave: servicio de demostración, puede limitar o rechazar sol
 Versión 2.2: inicio y término por dirección con selección y confirmación; marcadores bloqueados; corrección explícita con confirmación. Conserva almacenamiento anterior.
 
 Versión 2.3: mapa expandido, marcadores pequeños, dibujo libre, edición de zonas redibujando, orden arriba/abajo, conteos y trazado ocultable. La ruta calculada se conserva localmente hasta modificarla. Requiere internet para mapas y APIs.
+
+Versión 2.5: normalización chilena, sufijos de numeración, búsqueda individual, panel compacto con fotos ampliables y avance automático con estados y deshacer. Google Maps sigue siendo respaldo manual. Las coincidencias sin sufijo requieren confirmación. Pruebas locales de lógica y sintaxis; no se han probado GPS, cámara ni API en vivo.
