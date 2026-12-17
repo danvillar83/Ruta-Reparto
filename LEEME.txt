@@ -8,3 +8,5 @@ Rotación: en Configuración elige Manual, Automática o Norte fijo. En Manual g
 
 2.7: selección de un solo gesto, mapa libre al soltar, etiquetas a zoom 16, historial local y paleta turquesa. No borrar datos del navegador.
 2.8: marcadores persistentes, reapertura, historial de intentos, ubicación en vehículo, avance, edición de selecciones e inversión de pendientes.
+
+2.9: Zonas permanentes desde menú o icono ▧. Dibujar, nombrar, colorear, exportar/importar. Clasificación por coordenadas; primera zona gana en superposición. Preparación de carga por parada con contador de paquetes y voz opcional. Optimización por zonas en orden de creación, sin prioridades manuales activas. No incluye escáner nuevo.
